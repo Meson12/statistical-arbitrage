@@ -23,7 +23,7 @@ class PairsTests(unittest.TestCase):
 
     def test_signal_hysteresis(self):
         z = np.array([0, -2.2, -1.0, -0.4, 2.1, 0.2])
-        np.testing.assert_array_equal(mean_reversion_positions(z), [0, 1, 1, 0, -1, -1])
+        np.testing.assert_array_equal(mean_reversion_positions(z), [0, 1, 1, 0, -1, 0])
 
     def test_lagged_backtest(self):
         out = backtest_spread([0, .1, .1], [1, 0, 0])
